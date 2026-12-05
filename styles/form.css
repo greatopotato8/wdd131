@@ -1,7 +1,11 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  background-color: #4e535c;
 }
 
 h1 {
@@ -20,21 +24,12 @@ footer {
   max-width: 540px;
   margin-left: auto;
   margin-right: auto;
-  box-sizing: border-box;
 }
 
-body {
-  background-color: #4e535c;
-}
-
-.form {
-    width: 100%;
-    max-width: 520px;  
-    background-color: #ffff;    
-    margin: auto;      
+.form { 
+    background-color: #ffff;         
     padding: 2rem;
     text-align: left;      
-    box-sizing: border-box;
 }
 
 
