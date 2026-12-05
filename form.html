@@ -18,7 +18,7 @@
         <form method="get" action="review.html">
             <div class="form">
                 <div>
-                    <label class="field-label">Product Name
+                    <label class="field-label" for="product">Product Name</label>
                     <select id="product" name="select-product" required>
                         <option value="" disabled selected>Select a product ...</option>
                         <option value="fc-1888">flux capacitor</option>
@@ -27,13 +27,14 @@
                         <option value="ac-2000">low voltage reactor</option>
                         <option value="jj-1969">warp equalizer</option>
                     </select>
-                    </label>
+                   
                 </div>
                 <label class="field-label">Overall Rating</label>
                 <div class="rating-options">
                     
                     
                     <div class="rating-group">
+                        <fieldset>
                         <label class="rating-option">
                             <input type="radio" name="rating" value="1" id="rating1" required>
                             <span class="stars">⭐</span>
@@ -57,7 +58,7 @@
                     </div>
                 </div>
                 <div>
-                    <label class="field-label">Date of Installation</label>
+                    <label class="field-label" for="doi">Date of Installation</label>
                     <input type="date" name="installation" id="doi">
                 </div>
                 <div class="checkbox-group">
@@ -66,22 +67,22 @@
                     <label for="box1">Durability</label>
                     <input type="checkbox" name="durability" id="box1">
 
-                    <label for="box1">Ease of use</label>
+                    <label for="box2">Ease of use</label>
                     <input type="checkbox" name="ease" id="box2">
 
-                    <label for="box1">performance</label>
+                    <label for="box3">performance</label>
                     <input type="checkbox" name="performance" id="box3">
 
-                    <label for="box1">design</label>
+                    <label for="box4">design</label>
                     <input type="checkbox" name="design" id="box4">
                 </div>
                 <div>
                     <label for="review" class="field-label">Written Review (optional)</label>
-                    <textarea id="boxreview" name="written"></textarea>
+                    <textarea id="review" name="written"></textarea>
                 </div>
                 <div>
                     <label for="customer" class="field-label">Your Name (optional)</label>
-                    <input type="text" name="customer" id="human">
+                    <input type="text" name="human" id="customer">
                 </div>
                 <button type="submit" class="sub-button">Post Review</button>
             </div>
@@ -89,7 +90,9 @@
     </main>
     <footer>
     <div class="dateName">
-        <p><span id="current-year">©2026 Tate Ellsworth, Arizona</span></p>
+        <p>
+            <span id="current-year">©2026 Tate Ellsworth, Arizona</span>
+        </p>
         <p>Last Modified: <span id="dateDisplay"></span></p>
     </div>
     </footer>
