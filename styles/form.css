@@ -67,6 +67,14 @@ body {
   cursor: pointer;
 }
 
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.5rem;
+}
+
+
+
 .text-review{
 width: 50%;
 min-height: 50px;

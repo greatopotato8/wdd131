@@ -18,7 +18,7 @@
         <form method="get" action="review.html">
             <div class="form">
                 <div>
-                    <label class="field-label">Product Name</label>
+                    <label class="field-label">Product Name
                     <select id="product" name="select-product" required>
                         <option value="" disabled selected>Select a product ...</option>
                         <option value="fc-1888">flux capacitor</option>
@@ -27,11 +27,12 @@
                         <option value="ac-2000">low voltage reactor</option>
                         <option value="jj-1969">warp equalizer</option>
                     </select>
+                    </label>
                 </div>
                 <label class="field-label">Overall Rating</label>
                 <div class="rating-options">
                     
-
+                    
                     <div class="rating-group">
                         <label class="rating-option">
                             <input type="radio" name="rating" value="1" id="rating1" required>
@@ -46,7 +47,7 @@
                             <span class="stars">⭐⭐⭐</span>
                         </label>
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="4" id="ratings4">
+                            <input type="radio" name="rating" value="4" id="ratings4" required>
                             <span class="stars">⭐⭐⭐⭐</span>
                         </label>
                         <label class="rating-option">
@@ -59,9 +60,10 @@
                     <label class="field-label">Date of Installation</label>
                     <input type="date" name="installation" id="doi">
                 </div>
-                <div>
-                    <div>Which features did you find useful in the product? (check all that apply)</div>
-                    <label for="box1" class="field-label">Durability</label>
+                <div class="checkbox-group">
+                    <label>Which features did you find useful in the product? (check all that apply)</label>
+
+                    <label for="box1">Durability</label>
                     <input type="checkbox" name="durability" id="box1">
 
                     <label for="box1">Ease of use</label>
@@ -75,7 +77,7 @@
                 </div>
                 <div>
                     <label for="review" class="field-label">Written Review (optional)</label>
-                    <textarea></textarea>
+                    <textarea id="boxreview" name="written"></textarea>
                 </div>
                 <div>
                     <label for="customer" class="field-label">Your Name (optional)</label>
