@@ -20,7 +20,7 @@
                 <div>
                     <label class="field-label">Product Name</label>
                     <select id="product" name="select-product" required>
-                        <option>Select a product ...</option>
+                        <option value="" disabled selected>Select a product ...</option>
                         <option value="fc-1888">flux capacitor</option>
                         <option value="fc-2050">power laces</option>
                         <option value="fs-1987">time circuits</option>
@@ -34,23 +34,23 @@
 
                     <div class="rating-group">
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="1">
+                            <input type="radio" name="rating" value="1" id="rating1" required>
                             <span class="stars">⭐</span>
                         </label>
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="2">
+                            <input type="radio" name="rating" value="2" id="rating2" required>
                             <span class="stars">⭐⭐</span>
                         </label>
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="3">
+                            <input type="radio" name="rating" value="3" id="rating3" required>
                             <span class="stars">⭐⭐⭐</span>
                         </label>
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="4">
+                            <input type="radio" name="rating" value="4" id="ratings4">
                             <span class="stars">⭐⭐⭐⭐</span>
                         </label>
                         <label class="rating-option">
-                            <input type="radio" name="rating" value="5">
+                            <input type="radio" name="rating" value="5" id="rating5" required>
                             <span class="stars">⭐⭐⭐⭐⭐</span>
                         </label>
                     </div>
@@ -74,11 +74,11 @@
                     <input type="checkbox" name="design" id="box4">
                 </div>
                 <div>
-                    <label for="review" class="field-label">Written Review</label>
-                    <input type="textarea" name="review" id="textbox" class="text-review">
+                    <label for="review" class="field-label">Written Review (optional)</label>
+                    <textarea></textarea>
                 </div>
                 <div>
-                    <label for="customer" class="field-label">Your Name</label>
+                    <label for="customer" class="field-label">Your Name (optional)</label>
                     <input type="text" name="customer" id="human">
                 </div>
                 <button type="submit" class="sub-button">Post Review</button>
