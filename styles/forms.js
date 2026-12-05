@@ -1,3 +1,6 @@
+
+addEventListener()
+
 const defaultProducts = [
   {
     id: "fc-1888",

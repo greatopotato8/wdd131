@@ -7,6 +7,7 @@
     <meta name="description" content="Review for many different kinds of Electronics to help you out    ">
     <meta name="author" content="Tate Ellsworth">
     <link rel="stylesheet" href="styles/form.css">
+    <link rel="stylesheet" href="styles/form-small.css">
     <link rel="stylesheet" href="styles/getdates.js">
     <script rel="stylesheet" href="styles/forms.js"></script>
 </head> 
@@ -29,34 +30,31 @@
                     </select>
                    
                 </div>
-                <label class="field-label">Overall Rating</label>
-                <div class="rating-options">
-                    
-                    
-                    <div class="rating-group">
-                        <fieldset>
-                        <label class="rating-option">
-                            <input type="radio" name="rating" value="1" id="rating1" required>
-                            <span class="stars">⭐</span>
-                        </label>
-                        <label class="rating-option">
-                            <input type="radio" name="rating" value="2" id="rating2" required>
-                            <span class="stars">⭐⭐</span>
-                        </label>
-                        <label class="rating-option">
-                            <input type="radio" name="rating" value="3" id="rating3" required>
-                            <span class="stars">⭐⭐⭐</span>
-                        </label>
-                        <label class="rating-option">
-                            <input type="radio" name="rating" value="4" id="ratings4" required>
-                            <span class="stars">⭐⭐⭐⭐</span>
-                        </label>
-                        <label class="rating-option">
-                            <input type="radio" name="rating" value="5" id="rating5" required>
-                            <span class="stars">⭐⭐⭐⭐⭐</span>
-                        </label>
-                    </div>
+                <fieldset>
+                <legend class="field-label">Overall Rating</legend>
+                <div class="rating-group">
+                    <label class="rating-option">
+                    <input type="radio" name="rating" value="1" required>
+                    <span>⭐</span>
+                    </label>
+                    <label class="rating-option">
+                    <input type="radio" name="rating" value="2" required>
+                    <span>⭐⭐</span>
+                    </label>
+                    <label class="rating-option">
+                    <input type="radio" name="rating" value="3" required>
+                    <span>⭐⭐⭐</span>
+                    </label>
+                    <label class="rating-option">
+                    <input type="radio" name="rating" value="4" required>
+                    <span>⭐⭐⭐⭐</span>
+                    </label>
+                    <label class="rating-option">
+                    <input type="radio" name="rating" value="5" required>
+                    <span>⭐⭐⭐⭐⭐</span>
+                    </label>
                 </div>
+                </fieldset>
                 <div>
                     <label class="field-label" for="doi">Date of Installation</label>
                     <input type="date" name="installation" id="doi">
