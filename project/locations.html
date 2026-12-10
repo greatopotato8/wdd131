@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location</title>
+    <meta name="author" content="Tate Ellsworth">
+    <meta name="description" content="This is the location of our store!">
+    <link rel="stylesheet" href="styles/game-store.css">
+    <link rel="stylesheet" href="styles/game-store-small.css">
+    <script src="scripts/game-store.js"></script>
+</head>
+<body>
+    <header>
+        <img src="images/infinite.png" alt="Desert Range Logo" class="logo">
+        <h1>Desert Unlimited</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="board-games.html">Board Games</a></li>
+                <li><a href="card-games.html">Card Sets</a></li>
+                <li><a href="locations.html">Locations</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="location-layout">
+            <div class="location-info">
+                <img src="images/outside.jpg" alt="Phoenix Store">
+                <h2>Our location</h2>
+                <div class="location-text">
+                    <p>Desert Range Games is set in Phoenix AZ with many different games to choose from, we are located in 1740 W Adams St, Phoenix, AZ 85007. As a full service gaming store we stock board games, cards, and figurines for any collector or gamer. Browse our collection of hundreds of games and cards.</p>
+                    <p>our store holds plenty of space for those wanting to play inside the store and employees who can help answer any game questions you have!</p>
+                </div>
+            </div>
+            
+            <div class="location-adress">
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1664.5221261341871!2d-112.0756828!3d33.4481536!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872b12217422940f%3A0x16f6329bbaa8ef93!2s1740%20W%20Adams%20St%2C%20Phoenix%2C%20AZ%2085007!5e0!3m2!1sen!2sus!4v1796869803191!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+                <div class="map-text">
+                    <p>Address: 1740 W Adams St, Phoenix, AZ 85007</p>
+                    <p>Contact: (480)299-0021</p>
+                    <p>Hours: Open Mon-Sat, 10 AM-10 PM </p>
+                </div>
+            </div>
+        </div>
+        <div class="review">
+            <form method="get" action="review.html">
+                <h2>Write Us a Review!</h2>
+            <div class="form">
+                <fieldset>
+                    <legend class="field-label">Overall Rating</legend>
+                    <div class="rating-group">
+                        <label class="rating-option">
+                        <input type="radio" name="rating" value="1" id="star1" required>
+                        <span>⭐</span>
+                        </label>
+                        <label class="rating-option">
+                        <input type="radio" name="rating" value="2" id="star2" required>
+                        <span>⭐⭐</span>
+                        </label>
+                        <label class="rating-option">
+                        <input type="radio" name="rating" value="3" id="star3" required>
+                        <span>⭐⭐⭐</span>
+                        </label>
+                        <label class="rating-option">
+                        <input type="radio" name="rating" value="4" id="star 4" required>
+                        <span>⭐⭐⭐⭐</span>
+                        </label>
+                        <label class="rating-option">
+                        <input type="radio" name="rating" value="5" id="star5" required>
+                        <span>⭐⭐⭐⭐⭐</span>
+                        </label>
+                    </div>
+                </fieldset>
+                <div>
+                    <label for="customer" class="field-label">Your Name (optional)</label>
+                    <input type="text" name="human" id="customer">
+                </div>
+                <div>
+                    <label for="location" class="field-label">Written Review (optional)</label>
+                    <textarea id="location" name="written"></textarea>
+                </div>
+                
+                <button type="submit" class="sub-button">Post Review</button>
+            </div>
+        </form>
+        </div>
+    </main>
+     <footer>
+        <div class="dateName">
+            <p><span id="current-year">©2026 Desert Unlimited, Arizona</span></p>
+            <p>Last Modified: <span id="dateDisplay"></span></p>
+        </div>
+        <script src="scripts/getdates.js"></script>
+
+        <footer class="container">
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.png" alt="Facebook Icon" />
+            </a>
+
+            <a href="https://www.instagram.com/?hl=en">
+                <img src="images/instagram.jpg" alt="Instagram Icon" />
+            </a>
+
+            <a href="https://www.linkedin.com/">
+                <img src="images/Linkedin.jpg" alt="LinkedIn Icon" />
+            </a>
+        </nav>
+    </footer>
+    </body>

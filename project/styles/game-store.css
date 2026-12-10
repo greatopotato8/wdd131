@@ -1,0 +1,197 @@
+:root {
+    --main-color: #2e2397;
+    --secondary-color: #2c2926;
+    --secondary-color2: #00A86B;
+    --header-text-color: rgb(67, 67, 145);
+    --font: Georgia;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+header {
+    align-items: center;
+}
+
+header {
+    display: flex;
+    background-color: var(--main-color);
+    color: white ;
+    gap: 15px;
+    padding: 20px;
+}
+
+header, footer {
+    background-color: var(--main-color);
+}
+
+.logo { 
+    height: 70px;
+    width: auto;
+}
+
+nav {
+    background-color: var(--primary-color);
+    margin-left: auto;
+    font-size: 1.25rem;
+}
+
+nav ul {
+    display: grid;
+    list-style-type: none;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+h2{
+    color: var(--header-text-color);
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    max-height: 900px;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    top: 30%;
+    left: 37%;
+    padding: 1rem 1.25rem;
+    background-color: rgba(20, 18, 16, 1);
+    border-radius: 0.35rem;
+    text-align: center;
+}
+
+.home-details, .location-text {
+    text-align: center;
+    background-color: #423e3b;
+    padding: 0.20rem;
+}
+
+.cards-home img{
+    max-width: 10%;
+}
+
+.location-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+    gap: 2rem;
+    align-items: start;
+}
+
+.location-adress {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.map-text{
+    display: inline-block;
+    text-align: center;
+    background-color: #423e3b;
+    padding: 0.20rem;
+}
+
+.review form {
+    max-width: 32rem;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.review textarea {
+    min-height: 0.25rem;
+    width: 100px;
+}
+
+.review h2 {
+    text-align: center;
+}
+
+.cards-head{
+   text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.rating-group {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.rating-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.booster-2 {
+    max-width: 75%;
+}
+
+.booster-5 {
+    max-width: 70%;
+}
+
+.cards img {
+    display: block;
+    padding: 20px;
+    width: 50%;
+    height: auto;
+}
+
+.dateName {
+    padding-top: 20px;
+}
+
+footer img {
+    margin: 10px;
+    width: 40px;
+    padding: 2px;
+}
+
+footer a {
+    display: inline-block;
+}
+
+footer nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-right: 10px;
+}
+

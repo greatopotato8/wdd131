@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <meta name="author" content="Tate Ellsworth">
+    <meta name="description" content="Best game store in Arizona, with all your needed cards, games, and figurines!">
+    <link rel="stylesheet" href="styles/game-store.css">
+    <link rel="stylesheet" href="styles/game-store-small.css">
+    <script src="scripts/game-store.js"></script>
+</head>
+<body>
+    <header>
+        <img src="images/infinite.png" alt="Desert Range Logo" class="logo">
+        <h1>Desert Unlimited</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="board-games.html">Board Games</a></li>
+                <li><a href="card-games.html">Card Sets</a></li>
+                <li><a href="locations.html">Locations</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="images/Lunar-Insight-Foundations-MtG-Art.jpg" alt="hero-img">
+            <div class="hero-content">
+                <h2>Endless Desert of Entertainment.</h2>
+                <p>All things cards, games, and figures</p>
+            <form action="/search" method="get" role="search">
+                <input type="search" name="q" placeholder="Search..." aria-label="Search through site content">
+                <button type="submit">Search Product</button>
+                </form>
+            </div>
+        </section>
+        <div class="home-details">
+            <p>Desert Range games is a small family owned board game shop in the Phoenix, Arizona area. Were a board game store at heart however, we have branched out to providing trading cards, and miniature for others to enjoy </p>
+            <p>We stock Magic the gathering, The Pokémon Trading Card Game, and Yu-Gi-Oh Trading Card Game, for singles and sealed booster boxes. Come buy, sell, trade, and play Mon-Sat. </p>
+            <div class="cards-home">
+                <img src="images/yugioh.jpg" alt="yugioh-home">
+                <img src="images/magic.jpg" alt="Magic-home">
+                <img src="images/poke.jpg" alt="poke-home">
+            </div>
+            <h2>Shop Cards, Minis, & New Games at the Desert Range</h2>
+            <p>We restock with new releases monthly! come check out whats new.</p>
+            <img src="images/home-cards.jpg" alt="pokemon-cards">
+        </div>
+    </main>
+    <footer>
+        <div class="dateName">
+            <p><span id="current-year">©2026 Desert Unlimited, Arizona</span></p>
+            <p>Last Modified: <span id="dateDisplay"></span></p>
+        </div>
+        <script src="scripts/getdates.js"></script>
+
+        <footer class="container">
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.png" alt="Facebook Icon" />
+            </a>
+
+            <a href="https://www.instagram.com/?hl=en">
+                <img src="images/instagram.jpg" alt="Instagram Icon" />
+            </a>
+
+            <a href="https://www.linkedin.com/">
+                <img src="images/Linkedin.jpg" alt="LinkedIn Icon" />
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>
