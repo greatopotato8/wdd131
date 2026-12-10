@@ -178,6 +178,21 @@ h2{
     padding-top: 20px;
 }
 
+.blank {
+    padding: 400px;
+}
+
+.rev {
+    text-align: center;
+    max-width: 32rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    font-size: 1.25rem;
+    border: 2px solid white;
+    border-radius: 8px;
+}
+
+
 footer img {
     margin: 10px;
     width: 40px;
